@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+.ita-map-popup .maplibregl-popup-content {
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  padding: 12px 14px;
+  box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.16);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.ita-map-popup .maplibregl-popup-tip {
+  border-top-color: #cbd5e1;
+}
+
+.ita-map-popup .maplibregl-popup-close-button {
+  font-size: 16px;
+  color: #64748b;
+  padding: 4px 8px;
+}
+
+.ita-map-popup .maplibregl-popup-close-button:hover {
+  background: transparent;
+  color: #0f172a;
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 10px !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+}

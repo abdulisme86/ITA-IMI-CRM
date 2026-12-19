@@ -1,0 +1,6 @@
+{
+  "name": "Indonesia Market Intelligence | PT. Inovasi Teknik Asia",
+  "description": "Industrial market intelligence platform for PT. Inovasi Teknik Asia covering Indonesia's six core industrial sectors, facilities, CAPEX/OPEX intelligence, and verified research workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
